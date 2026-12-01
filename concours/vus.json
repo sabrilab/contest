@@ -1,5 +1,5 @@
 {
-  "derniere_verification": "2026-11-30",
+  "derniere_verification": "2026-12-01",
   "concours": [
     {"slug": "talent-contest", "nom": "Talent Contest", "statut": "dépôts fermés", "fiche": null},
     {"slug": "higgsfield-global-film-festival", "nom": "Higgsfield Festival", "statut": "terminé", "fiche": null},
@@ -8,6 +8,6 @@
     {"slug": "wcc-the-whole-scene", "nom": "WCC#3: The Whole Scene", "statut": "terminé", "fiche": null},
     {"slug": "wcc-without-a-word", "nom": "WCC#4: Without a Word", "statut": "terminé", "fiche": null},
     {"slug": "wcc-the-escape", "nom": "WCC#5: The Escape", "statut": "terminé", "fiche": null},
-    {"slug": "wcc-the-fixed-frame", "nom": "WCC#6: The Fixed Frame", "statut": "ouvert jusqu'au 1er déc. 18h (Paris)", "fiche": "concours/wcc-06-the-fixed-frame.md"}
+    {"slug": "wcc-the-fixed-frame", "nom": "WCC#6: The Fixed Frame", "statut": "en jugement, résultats le 2 déc. 18h (Paris)", "fiche": "concours/wcc-06-the-fixed-frame.md"}
   ]
 }
