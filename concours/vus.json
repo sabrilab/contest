@@ -1,5 +1,5 @@
 {
-  "derniere_verification": "2026-12-07",
+  "derniere_verification": "2026-12-08",
   "concours": [
     {
       "slug": "talent-contest",
@@ -52,7 +52,7 @@
     {
       "slug": "wcc-before-they-meet",
       "nom": "WCC#7: Before They Meet",
-      "statut": "ouvert jusqu'au 8 déc. 18h (Paris)",
+      "statut": "en jugement, résultats le 9 déc. 18h (Paris)",
       "fiche": "concours/wcc-07-before-they-meet.md"
     }
   ]
