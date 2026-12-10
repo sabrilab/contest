@@ -1,5 +1,5 @@
 {
-  "derniere_verification": "2026-12-09",
+  "derniere_verification": "2026-12-10",
   "concours": [
     {
       "slug": "talent-contest",
@@ -52,8 +52,29 @@
     {
       "slug": "wcc-before-they-meet",
       "nom": "WCC#7: Before They Meet",
-      "statut": "en jugement, résultats le 9 déc. 18h (Paris)",
+      "statut": "terminé, gagnants annoncés le 9 déc.",
       "fiche": "concours/wcc-07-before-they-meet.md"
+    },
+    {
+      "slug": "wcc-close-enough",
+      "nom": "WCC#8: Close Enough",
+      "statut": "ouvert jusqu'au 15 déc. 18h (à confirmer)",
+      "fiche": "concours/wcc-08-close-enough.md",
+      "a_completer": true
+    },
+    {
+      "slug": "runtime-contest",
+      "nom": "RUN:TIME Hackathon (500 000 $)",
+      "statut": "inconnu, page illisible",
+      "fiche": null,
+      "a_completer": true
+    },
+    {
+      "slug": "arena",
+      "nom": "Prompt Battle Hackathon (500 000 $)",
+      "statut": "inconnu, page illisible",
+      "fiche": null,
+      "a_completer": true
     }
   ]
 }
