@@ -1,5 +1,5 @@
 {
-  "derniere_verification": "2026-12-12",
+  "derniere_verification": "2026-12-13",
   "concours": [
     {
       "slug": "talent-contest",
@@ -65,14 +65,13 @@
     {
       "slug": "runtime-contest",
       "nom": "RUN:TIME Hackathon (500 000 $)",
-      "statut": "inconnu, page illisible",
-      "fiche": null,
-      "a_completer": true
+      "statut": "dépôts fermés, jury en délibération",
+      "fiche": null
     },
     {
       "slug": "arena",
       "nom": "Prompt Battle Hackathon (500 000 $)",
-      "statut": "inconnu, page illisible",
+      "statut": "ouvert (date de fin non affichée)",
       "fiche": null,
       "a_completer": true
     }
