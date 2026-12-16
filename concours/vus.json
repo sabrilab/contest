@@ -1,5 +1,5 @@
 {
-  "derniere_verification": "2026-12-15",
+  "derniere_verification": "2026-12-16",
   "concours": [
     {
       "slug": "talent-contest",
@@ -58,7 +58,7 @@
     {
       "slug": "wcc-close-enough",
       "nom": "WCC#8: Close Enough",
-      "statut": "ouvert jusqu'au 15 déc. 18h (à confirmer)",
+      "statut": "en jugement",
       "fiche": "concours/wcc-08-close-enough.md",
       "a_completer": true
     },
@@ -72,6 +72,13 @@
       "slug": "arena",
       "nom": "Prompt Battle Hackathon (500 000 $)",
       "statut": "ouvert (date de fin non affichée)",
+      "fiche": null,
+      "a_completer": true
+    },
+    {
+      "slug": "runtime-sakuga",
+      "nom": "RUN:TIME Sakuga (200 000 $)",
+      "statut": "inconnu, page illisible",
       "fiche": null,
       "a_completer": true
     }
