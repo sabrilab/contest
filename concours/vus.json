@@ -1,5 +1,5 @@
 {
-  "derniere_verification": "2026-12-17",
+  "derniere_verification": "2026-12-18",
   "concours": [
     {
       "slug": "talent-contest",
@@ -58,28 +58,34 @@
     {
       "slug": "wcc-close-enough",
       "nom": "WCC#8: Close Enough",
-      "statut": "en jugement",
+      "statut": "terminé le 16 déc.",
       "fiche": "concours/wcc-08-close-enough.md",
       "a_completer": true
     },
     {
       "slug": "runtime-contest",
       "nom": "RUN:TIME Hackathon (500 000 $)",
-      "statut": "dépôts fermés, jury en délibération",
+      "statut": "terminé, gagnants annoncés",
       "fiche": null
     },
     {
       "slug": "arena",
       "nom": "Prompt Battle Hackathon (500 000 $)",
-      "statut": "ouvert (date de fin non affichée)",
-      "fiche": null,
-      "a_completer": true
+      "statut": "terminé, gagnants annoncés",
+      "fiche": null
     },
     {
       "slug": "runtime-sakuga",
       "nom": "RUN:TIME Sakuga (200 000 $)",
-      "statut": "inconnu, page illisible",
+      "statut": "plus affiché le 18 déc., statut inconnu",
       "fiche": null,
+      "a_completer": true
+    },
+    {
+      "slug": "wcc-special-zephyr",
+      "nom": "WCC Special: Zephyr",
+      "statut": "ouvert jusqu'au 30 déc.",
+      "fiche": "concours/wcc-special-zephyr.md",
       "a_completer": true
     }
   ]
