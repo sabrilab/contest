@@ -1,5 +1,5 @@
 {
-  "derniere_verification": "2026-12-18",
+  "derniere_verification": "2026-12-19",
   "concours": [
     {
       "slug": "talent-contest",
@@ -87,6 +87,18 @@
       "statut": "ouvert jusqu'au 30 déc.",
       "fiche": "concours/wcc-special-zephyr.md",
       "a_completer": true
+    },
+    {
+      "slug": "higgsfield-seedance-2-contest",
+      "nom": "Higgsfield Seedance 2.0 Contest",
+      "statut": "terminé (avr.)",
+      "fiche": null
+    },
+    {
+      "slug": "make-your-action-scene",
+      "nom": "Make Your Action Scene",
+      "statut": "terminé (mars)",
+      "fiche": null
     }
   ]
 }
