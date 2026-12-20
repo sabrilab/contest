@@ -4,9 +4,9 @@
 
 - **Lien** : https://higgsfield.ai/contests/wcc-special-zephyr
 - **Type** : Weekly Challenge spécial (format plus long que d'habitude)
-- **Dates** : ouvert jusqu'au **30 déc.** (heure exacte non lue ; par analogie avec les WCC, ce jour-là est peut-être celui des résultats, donc dépôt possiblement la veille à 18h)
+- **Dates** : ouvert jusqu'au **28 déc.** (la liste affichait le 30 déc. le 18, puis le 28 déc. le 20 ; heure exacte non lue, viser le 27 déc. au plus tard)
 - **Prix** : **500 000 crédits** au total (répartition non lue)
-- **Participants** : 468 films déposés au 18 déc.
+- **Participants** : 965 films déposés au 20 déc.
 
 ## Le brief en une phrase
 Un film de **60 à 180 secondes** dans l'univers de **Zephyr**, construit autour d'**au moins un de ses personnages officiels**.
