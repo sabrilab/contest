@@ -1,5 +1,5 @@
 {
-  "derniere_verification": "2026-12-23",
+  "derniere_verification": "2026-12-24",
   "concours": [
     {
       "slug": "talent-contest",
@@ -99,6 +99,13 @@
       "nom": "Make Your Action Scene",
       "statut": "terminé (mars)",
       "fiche": null
+    },
+    {
+      "slug": "arena-zero",
+      "nom": "Arena Zero",
+      "statut": "ouvert, dépôts du 30 déc. 23h au 6 janv. 23h (Paris)",
+      "fiche": "concours/arena-zero.md",
+      "a_completer": true
     }
   ]
 }
