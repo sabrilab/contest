@@ -1,5 +1,5 @@
 {
-  "derniere_verification": "2026-12-27",
+  "derniere_verification": "2026-12-28",
   "concours": [
     {
       "slug": "talent-contest",
@@ -84,7 +84,7 @@
     {
       "slug": "wcc-special-zephyr",
       "nom": "WCC Special: Zephyr",
-      "statut": "ouvert jusqu'au 28 déc.",
+      "statut": "en jugement",
       "fiche": "concours/wcc-special-zephyr.md",
       "a_completer": true
     },
