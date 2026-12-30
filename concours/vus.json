@@ -1,5 +1,5 @@
 {
-  "derniere_verification": "2026-12-29",
+  "derniere_verification": "2026-12-30",
   "concours": [
     {
       "slug": "talent-contest",
@@ -105,6 +105,13 @@
       "nom": "Arena Zero",
       "statut": "ouvert, dépôts du 30 déc. 23h au 6 janv. 23h (Paris)",
       "fiche": "concours/arena-zero.md",
+      "a_completer": true
+    },
+    {
+      "slug": "animation-contest",
+      "nom": "Animation Contest (500 000 $)",
+      "statut": "ouvert, dépôts du 15 au 26 janv.",
+      "fiche": "concours/animation-contest.md",
       "a_completer": true
     }
   ]
