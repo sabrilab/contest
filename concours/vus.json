@@ -1,5 +1,5 @@
 {
-  "derniere_verification": "2026-12-30",
+  "derniere_verification": "2026-12-31",
   "concours": [
     {
       "slug": "talent-contest",
@@ -84,7 +84,7 @@
     {
       "slug": "wcc-special-zephyr",
       "nom": "WCC Special: Zephyr",
-      "statut": "en jugement",
+      "statut": "terminé (30 déc.), résultats à venir",
       "fiche": "concours/wcc-special-zephyr.md",
       "a_completer": true
     },
@@ -113,6 +113,12 @@
       "statut": "ouvert, dépôts du 15 au 26 janv.",
       "fiche": "concours/animation-contest.md",
       "a_completer": true
+    },
+    {
+      "slug": "wcc-stroke-of-midnight",
+      "nom": "WCC#9 : Stroke of Midnight",
+      "statut": "ouvert, dépôts jusqu'au mar. 5 janv. 2027 17h59 Paris",
+      "fiche": "concours/wcc-09-stroke-of-midnight.md"
     }
   ]
 }
